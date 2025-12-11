@@ -1,0 +1,8 @@
+# Production dependencies
+# (empty for this simple project)
+
+# Development/Testing dependencies
+pytest>=7.0.0
+pytest-cov>=4.0.0
+flake8>=6.0.0
+
